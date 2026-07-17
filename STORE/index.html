@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="soussproduit, soins naturels essentiels pour la peau et le corps." />
+  <title>soussproduit — Soins naturels</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <div class="announcement">Livraison offerte dès 49 € <span>•</span> 100 % d'origine naturelle</div>
+  <header class="site-header">
+    <button class="icon-btn menu-btn" aria-label="Ouvrir le menu">☰</button>
+    <a href="#accueil" class="logo" aria-label="soussproduit, accueil">souss<span>produit</span></a>
+    <nav aria-label="Navigation principale"><a href="#boutique">Boutique</a><a href="#rituels">Nos rituels</a><a href="#histoire">Notre histoire</a></nav>
+    <div class="header-tools"><button class="icon-btn search-toggle" aria-label="Rechercher">⌕</button><button class="icon-btn" aria-label="Mes favoris">♡</button><button class="bag-btn" aria-label="Ouvrir le panier">Sac <span id="cart-count">0</span></button></div>
+  </header>
+  <div class="search-bar"><input type="search" id="search" placeholder="Que recherchez-vous ?" aria-label="Rechercher un produit"><button aria-label="Lancer la recherche">→</button></div>
+
+  <main id="accueil">
+    <section class="hero">
+      <div class="hero-content"><p class="eyebrow">La nature en douceur</p><h1>Des soins qui<br><em>font du bien.</em></h1><p>Des formules expertes, pensées avec le vivant.<br>Pour une peau naturellement éclatante.</p><a class="button button-dark" href="#boutique">Découvrir la collection <span>→</span></a></div>
+      <div class="hero-image"><img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=1400&q=85" alt="Produits de soin naturels sur une table en bois"><div class="sun"></div><p class="vertical-label">Rituels essentiels · 2026</p></div>
+    </section>
+
+    <section class="values" aria-label="Nos engagements"><div><b>01</b><span>Ingrédients<br>conscients</span></div><div><b>02</b><span>Fabriqué<br>en France</span></div><div><b>03</b><span>Packagings<br>responsables</span></div><div><b>04</b><span>Vegan &<br>sans cruauté</span></div></section>
+
+    <section class="categories" id="rituels"><div class="section-heading"><div><p class="eyebrow">Choisir son rituel</p><h2>Prendre soin de soi,<br><em>simplement.</em></h2></div><a href="#boutique" class="text-link">Voir tous les soins <span>→</span></a></div><div class="category-grid">
+      <a href="#boutique" class="category-card tall"><img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=900&q=80" alt="Soin visage naturel"><span>Visage <i>→</i></span></a>
+      <a href="#boutique" class="category-card"><img src="https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?auto=format&fit=crop&w=900&q=80" alt="Soin corps naturel"><span>Corps <i>→</i></span></a>
+      <a href="#boutique" class="category-card"><img src="https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=900&q=80" alt="Soin cheveux naturel"><span>Cheveux <i>→</i></span></a>
+    </div></section>
+
+    <section class="products" id="boutique"><div class="section-heading"><div><p class="eyebrow">Nos essentiels</p><h2>Les préférés de<br><em>votre peau.</em></h2></div><div class="slider-controls"><button aria-label="Précédent">←</button><button aria-label="Suivant">→</button></div></div><div class="product-grid" id="product-grid"></div></section>
+
+    <section class="editorial" id="histoire"><div class="editorial-photo"><img src="https://images.unsplash.com/photo-1608571423539-e951a2d9d87c?auto=format&fit=crop&w=1200&q=85" alt="Fleur et soin naturel"><span class="stamp">NATUREL<br>PAR ESSENCE</span></div><div class="editorial-copy"><p class="eyebrow">Notre philosophie</p><h2>La beauté n'a pas besoin<br>d'en faire trop.</h2><p>Nous croyons au pouvoir des plantes et aux gestes simples. Chaque formule soussproduit est créée pour respecter votre peau autant que notre planète.</p><a href="#" class="text-link">En savoir plus <span>→</span></a></div></section>
+
+    <section class="quote"><span>“</span><blockquote>Une routine épurée, sensorielle et<br>profondément <em>bienveillante.</em></blockquote><p>— L'ÉQUIPE SOUSSPRODUIT</p></section>
+    <section class="newsletter"><div><p class="eyebrow">Un peu de douceur dans votre boîte mail</p><h2>Entrez dans le<br>cercle soussproduit.</h2></div><form id="newsletter-form"><label for="email">Votre adresse e-mail</label><div><input required type="email" id="email" placeholder="bonjour@exemple.com"><button type="submit">Je m'inscris <span>→</span></button></div><small>En vous inscrivant, vous acceptez notre politique de confidentialité.</small></form></section>
+  </main>
+  <footer><a class="logo" href="#accueil">souss<span>produit</span></a><div><h3>Découvrir</h3><a href="#boutique">La boutique</a><a href="#rituels">Nos rituels</a><a href="#histoire">Notre histoire</a></div><div><h3>À votre écoute</h3><a href="#">Contact</a><a href="#">Livraison & retours</a><a href="#">FAQ</a></div><div><h3>Suivez-nous</h3><a href="#">Instagram</a><a href="#">Pinterest</a></div><p class="copyright">© 2026 soussproduit. Tous droits réservés.</p></footer>
+  <aside class="cart-panel" aria-label="Panier"><div class="cart-head"><h2>Votre sac <span id="cart-title-count">(0)</span></h2><button class="close-cart" aria-label="Fermer">×</button></div><div id="cart-items" class="cart-items"><p class="empty">Votre sac est encore vide.</p></div><div class="cart-footer"><div><span>Sous-total</span><b id="cart-total">0,00 €</b></div><button class="button button-dark checkout">Passer au paiement <span>→</span></button></div></aside><div class="overlay"></div>
+  <section class="payment-modal" aria-modal="true" role="dialog" aria-label="Finaliser la commande"><div class="payment-card"><button class="close-payment" aria-label="Fermer">×</button><p class="eyebrow">Commande par WhatsApp</p><h2>Vos coordonnées</h2><div class="payment-summary"><span>Total de votre commande</span><b id="payment-total">0,00 €</b></div><form id="payment-form"><label>Nom complet<input required name="name" autocomplete="name" placeholder="Votre nom et prénom"></label><label>Téléphone WhatsApp<input required name="phone" type="tel" autocomplete="tel" placeholder="06 00 00 00 00"></label><label>Adresse e-mail<input required name="email" type="email" autocomplete="email" placeholder="vous@exemple.com"></label><label>Adresse de livraison<input required name="address" autocomplete="street-address" placeholder="Rue, ville, code postal"></label><button class="button button-dark" type="submit">Commander par WhatsApp <span>→</span></button><small>Vous serez redirigé(e) vers WhatsApp pour envoyer votre demande.</small></form></div></section>
+  <div class="toast" role="status">Ajouté à votre sac</div>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
